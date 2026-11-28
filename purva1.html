@@ -1,0 +1,62 @@
+<!DOCTYPE html><html>
+<head>
+    <title>Student Registration</title><style>
+    body {
+        font-family: Arial;
+        background-color: lightblue;
+        text-align: center;
+    }
+
+    form {
+        background: white;
+        padding: 20px;
+        width: 350px;
+        margin: 40px auto;
+        border-radius: 10px;
+    }
+
+    input {
+        padding: 8px;
+        margin: 8px;
+    }
+
+    button {
+        background: green;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        cursor: pointer;
+    }
+</style>
+
+</head><body><form onsubmit="register(event)">
+    <h2>Student Registration</h2>
+
+    Student Name:<br>
+    <input type="text" placeholder="Enter Name" required><br>
+
+    Email:<br>
+    <input type="email" placeholder="Enter Email" required><br>
+
+    Address:<br>
+    <input type="text" placeholder="Enter Address" required><br>
+
+    Gender:<br>
+    <input type="radio" name="gender" value="Male" required> Male
+    <input type="radio" name="gender" value="Female"> Female<br>
+
+    Date of Birth:<br>
+    <input type="date" required><br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+<script>
+    function register(event) {
+        event.preventDefault();
+        alert("Registration Successfully Completed!");
+    }
+</script>
+
+</body>
+</html>
